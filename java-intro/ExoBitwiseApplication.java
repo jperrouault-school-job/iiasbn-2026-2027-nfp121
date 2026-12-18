@@ -21,5 +21,19 @@ public class ExoBitwiseApplication {
 
         System.out.println("Valeur => " + result);
         System.out.println("Valeur binaire => " + Integer.toBinaryString(result));
+
+        System.out.println("-------------------------------");
+
+        // Solution #1
+        System.out.println("Boolean 1 => " + ((result & 1 << 2) != 0));
+        System.out.println("Boolean 2 => " + ((result & 1 << 1) != 0));
+        System.out.println("Boolean 3 => " + ((result & 1) != 0));
+
+        System.out.println("-------------------------------");
+
+        // Solution #2
+        System.out.println("Boolean 1 => " + ((1 & result >> 2) == 1));
+        System.out.println("Boolean 2 => " + ((1 & result >> 1) == 1));
+        System.out.println("Boolean 3 => " + ((1 & result) == 1));
     }
 }
